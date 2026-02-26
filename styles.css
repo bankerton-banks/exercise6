@@ -1,0 +1,48 @@
+.trapezoid {
+	border-bottom: 200px solid blue;
+	border-left: 100px solid transparent;
+	border-right: 100px solid transparent;
+	height: 0;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 5em;
+	width: 500px;
+    color: indianred;
+    letter-spacing: -5px;
+    margin: auto;
+    margin-top: 50px;
+    cursor: pointer;
+    animation: spinCW 3s linear infinite;
+}
+
+@keyframes spinCW {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+@keyframes spinCCW {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(-360deg); }
+}
+
+.clockwise {
+    animation: spinCW 3s linear infinite;
+}
+
+.counter-clockwise {
+    animation: spinCCW 3s linear infinite;
+}
+
+body{
+    background-color: indianred;
+}
+
+h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 6em;
+    line-height: 60pt;
+    letter-spacing: -5px;
+    color: blue;
+    margin-top: 20px;
+    margin-left: 20px;
+}
